@@ -1,0 +1,371 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "totalQuestions": 10,
+    "categories": ["logic", "spatial", "numerical", "pattern"],
+    "difficulties": [1, 2, 3, 4, 5],
+    "estimatedDuration": 15
+  },
+  "questions": [
+    {
+      "id": 1,
+      "category": "logic",
+      "difficulty": 1,
+      "questionText": "Choisissez la tuile qui complète la rangée: le motif alterne carré clair puis carré sombre avec un point central qui se décale d'une case vers la droite.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Identifiez l'alternance de couleur et le déplacement du point central.",
+      "options": [
+        {
+          "id": "q1_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré sombre avec point centré",
+          "isCorrect": true
+        },
+        {
+          "id": "q1_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré clair avec point en haut à droite",
+          "isCorrect": false
+        },
+        {
+          "id": "q1_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré sombre avec point en bas à gauche",
+          "isCorrect": false
+        },
+        {
+          "id": "q1_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré clair sans point",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 1,
+      "points": 8
+    },
+    {
+      "id": 2,
+      "category": "spatial",
+      "difficulty": 1,
+      "questionText": "Trouvez la pièce qui complète la rotation: un L sombre tourne de 90° horaire à chaque étape.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Repérez l'angle du L après une rotation supplémentaire de 90° horaire.",
+      "options": [
+        {
+          "id": "q2_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "L sombre orienté vers le bas",
+          "isCorrect": false
+        },
+        {
+          "id": "q2_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "L sombre orienté à gauche",
+          "isCorrect": true
+        },
+        {
+          "id": "q2_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "L sombre orienté vers le haut",
+          "isCorrect": false
+        },
+        {
+          "id": "q2_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "L sombre inversé en miroir",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 1,
+      "points": 9
+    },
+    {
+      "id": 3,
+      "category": "numerical",
+      "difficulty": 2,
+      "questionText": "La suite de nombres suit deux règles alternées: +3 puis x2. Quel est le prochain terme après 7 ?",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Appliquez l'alternance addition puis multiplication.",
+      "options": [
+        {
+          "id": "q3_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 14",
+          "isCorrect": true
+        },
+        {
+          "id": "q3_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 10",
+          "isCorrect": false
+        },
+        {
+          "id": "q3_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 11",
+          "isCorrect": false
+        },
+        {
+          "id": "q3_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 16",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 2,
+      "points": 12
+    },
+    {
+      "id": 4,
+      "category": "logic",
+      "difficulty": 2,
+      "questionText": "Dans une grille 3x3, chaque ligne ajoute un point noir supplémentaire et décale un carré sombre vers la droite. Sélectionnez la tuile manquante de la dernière colonne.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Combinez le comptage des points et le décalage du carré sombre.",
+      "options": [
+        {
+          "id": "q4_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré sombre à droite avec trois points noirs",
+          "isCorrect": true
+        },
+        {
+          "id": "q4_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré sombre centré avec deux points noirs",
+          "isCorrect": false
+        },
+        {
+          "id": "q4_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré clair à droite avec trois points noirs",
+          "isCorrect": false
+        },
+        {
+          "id": "q4_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Carré sombre à gauche avec trois points noirs",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 2,
+      "points": 12
+    },
+    {
+      "id": 5,
+      "category": "spatial",
+      "difficulty": 3,
+      "questionText": "Un triangle noir se déplace en spirale horaire et change d'orientation de 90°. Choisissez la position suivante.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Suivez la trajectoire spirale et l'orientation du triangle.",
+      "options": [
+        {
+          "id": "q5_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Triangle noir orienté vers la gauche en bas à droite",
+          "isCorrect": false
+        },
+        {
+          "id": "q5_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Triangle noir orienté vers le haut en bas au centre",
+          "isCorrect": false
+        },
+        {
+          "id": "q5_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Triangle noir orienté vers la droite en bas à gauche",
+          "isCorrect": true
+        },
+        {
+          "id": "q5_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Triangle noir orienté vers le bas au centre",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 2,
+      "points": 15
+    },
+    {
+      "id": 6,
+      "category": "numerical",
+      "difficulty": 3,
+      "questionText": "Deux séquences imbriquées: la première augmente de +4, la seconde de +6. Les termes s'entrelacent. Quel est le prochain nombre après 22 ?",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Séparez les suites impaires/paires pour identifier la progression.",
+      "options": [
+        {
+          "id": "q6_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 26",
+          "isCorrect": false
+        },
+        {
+          "id": "q6_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 28",
+          "isCorrect": true
+        },
+        {
+          "id": "q6_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 30",
+          "isCorrect": false
+        },
+        {
+          "id": "q6_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Nombre 24",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 2,
+      "points": 15
+    },
+    {
+      "id": 7,
+      "category": "logic",
+      "difficulty": 4,
+      "questionText": "Un carré clair se subdivise en quatre cases; à chaque étape, une diagonale se noircit en tournant de 90° et un cercle noir apparaît dans la case opposée. Choisissez l'étape suivante.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Combinez la rotation de la diagonale et la position opposée du cercle.",
+      "options": [
+        {
+          "id": "q7_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Diagonale bas-gauche vers haut-droite, cercle en haut-gauche",
+          "isCorrect": false
+        },
+        {
+          "id": "q7_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Diagonale haut-gauche vers bas-droite, cercle en bas-gauche",
+          "isCorrect": false
+        },
+        {
+          "id": "q7_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Diagonale bas-droite vers haut-gauche, cercle en haut-droit",
+          "isCorrect": true
+        },
+        {
+          "id": "q7_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Diagonale haut-droite vers bas-gauche, cercle en bas-droit",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 3,
+      "points": 18
+    },
+    {
+      "id": 8,
+      "category": "spatial",
+      "difficulty": 4,
+      "questionText": "Trois formes (cercle, carré, triangle) se déplacent autour d'un centre en suivant une rotation horaire; chaque étape échange aussi la couleur entre clair et sombre. Trouvez la prochaine configuration.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Suivez la rotation et l'inversion de couleur à chaque étape.",
+      "options": [
+        {
+          "id": "q8_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Cercle en haut sombre, carré à droite clair, triangle en bas sombre",
+          "isCorrect": false
+        },
+        {
+          "id": "q8_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Cercle en bas clair, carré à gauche sombre, triangle en haut clair",
+          "isCorrect": false
+        },
+        {
+          "id": "q8_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Cercle à gauche sombre, carré en haut clair, triangle à droite sombre",
+          "isCorrect": true
+        },
+        {
+          "id": "q8_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Cercle à droite clair, carré en bas sombre, triangle à gauche clair",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 3,
+      "points": 18
+    },
+    {
+      "id": 9,
+      "category": "pattern",
+      "difficulty": 5,
+      "questionText": "Dans une matrice 3x3, chaque ligne ajoute une barre horizontale noire et chaque colonne ajoute une barre verticale claire. La case manquante doit combiner les deux additions finales.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Superposez la logique des lignes (barre noire) et des colonnes (barre claire).",
+      "options": [
+        {
+          "id": "q9_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Barre horizontale noire et barre verticale claire croisées au centre",
+          "isCorrect": true
+        },
+        {
+          "id": "q9_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Barre horizontale noire seulement",
+          "isCorrect": false
+        },
+        {
+          "id": "q9_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Barre verticale claire seulement",
+          "isCorrect": false
+        },
+        {
+          "id": "q9_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Aucune barre, case vide",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 3,
+      "points": 22
+    },
+    {
+      "id": 10,
+      "category": "logic",
+      "difficulty": 5,
+      "questionText": "Une séquence de formes passe de plein à contour, tout en inversant la couleur et en se déplaçant diagonalement. La dernière tuile doit présenter la transformation combinée maximale.",
+      "questionImage": "https://placehold.co/600x400/png",
+      "instructions": "Appliquez les trois transformations: passage en contour, inversion de couleur, déplacement diagonal.",
+      "options": [
+        {
+          "id": "q10_opt1",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Hexagone en contour clair décalé en bas à droite",
+          "isCorrect": true
+        },
+        {
+          "id": "q10_opt2",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Hexagone plein sombre décalé en bas à droite",
+          "isCorrect": false
+        },
+        {
+          "id": "q10_opt3",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Hexagone en contour sombre décalé en haut à gauche",
+          "isCorrect": false
+        },
+        {
+          "id": "q10_opt4",
+          "image": "https://placehold.co/200x200/png",
+          "alt": "Hexagone plein clair centré",
+          "isCorrect": false
+        }
+      ],
+      "timeWeight": 3,
+      "points": 22
+    }
+  ]
+}
